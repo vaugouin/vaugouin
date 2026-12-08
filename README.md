@@ -4,6 +4,8 @@ Coder and consultant near Paris, working with AI agents. Bilingual French and En
 
 I connect existing AI agents to a large movie and TV database so that people can talk to it. You ask a question out loud, the way you would ask a film buff, and the answer comes back as something to explore, full of posters and images, where each answer leads to the next question. I don't build the agents, I wire them to my data, and I build all of it with Claude Code and Codex.
 
+Try it yourself at [demo.vaugouin.com](https://demo.vaugouin.com/): the voice app and the web app, in BYOK mode (bring your own OpenAI API key).
+
 I am also a regular contributor to [TMDb](https://www.themoviedb.org/u/vaugouin), the community database that feeds this work, so I sit on both sides: the one who queries the data and the one who adds to it.
 
 ## How the repositories fit together
