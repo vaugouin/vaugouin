@@ -4,7 +4,7 @@ Coder and consultant near Paris, working with AI agents. Bilingual French and En
 
 I connect existing AI agents to a large movie and TV database so that people can talk to it. You ask a question out loud, the way you would ask a film buff, and the answer comes back as something to explore, full of posters and images, where each answer leads to the next question. I don't build the agents, I wire them to my data, and I build all of it with Claude Code and Codex.
 
-Try it yourself at [demo.vaugouin.com](https://demo.vaugouin.com/): the voice app and the web app, in BYOK mode (bring your own OpenAI API key).
+Try it yourself at [demo.vaugouin.com](https://demo.vaugouin.com/): the [voice app](https://demo.vaugouin.com/voice/) and the [web app](https://demo.vaugouin.com/en/), in BYOK mode (bring your own OpenAI API key).
 
 I am also a regular contributor to [TMDb](https://www.themoviedb.org/u/vaugouin), the community database that feeds this work, so I sit on both sides: the one who queries the data and the one who adds to it.
 
@@ -45,9 +45,9 @@ flowchart LR
 **Serving**
 
 - [fastapi-text2sql](https://github.com/vaugouin/fastapi-text2sql): turns natural-language questions into SQL, as a REST API and an MCP server.
-- [voice-agent](https://github.com/vaugouin/voice-agent): the voice and chat front end.
+- [voice-agent](https://github.com/vaugouin/voice-agent): the voice and chat front end. [Live demo](https://demo.vaugouin.com/voice/).
 - [t2s-web](https://github.com/vaugouin/t2s-web): a web client for the API.
-- [t2s-front](https://github.com/vaugouin/t2s-front): the PHP web front end of the database. A question in English or French comes back as cards, rankings, timelines or a verdict, and every movie, series and person has its page with images, Wikidata properties and Wikipedia sections.
+- [t2s-front](https://github.com/vaugouin/t2s-front): the PHP web front end of the database. A question in English or French comes back as cards, rankings, timelines or a verdict, and every movie, series and person has its page with images, Wikidata properties and Wikipedia sections. [Live demo](https://demo.vaugouin.com/en/).
 - [listening-companion](https://github.com/vaugouin/listening-companion): a silent visual companion for movie conversations.
 
 **Evaluation and monitoring**
